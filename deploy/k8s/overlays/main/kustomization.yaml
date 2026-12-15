@@ -13,4 +13,4 @@ images:
   - name: registry.tumidanski/jtumidanski/portfolio
     # Placeholder until the first main run pins a real SHA. Not numeric on
     # purpose: kustomize rejects an unquoted all-digit tag as a number.
-    newTag: ee7902d73ae013edbdf176df2361b74187772aea
+    newTag: ed0714f4ce002d548c92cf5793683b1e5159d000
